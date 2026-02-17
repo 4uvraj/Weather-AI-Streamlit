@@ -1,0 +1,16 @@
+# Environment Variables (Secrets)
+.env
+
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VS Code Settings (optional)
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
